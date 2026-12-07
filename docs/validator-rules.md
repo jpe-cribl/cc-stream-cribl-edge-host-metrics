@@ -1,6 +1,6 @@
 # Validator rules (vct-cribl-pack-validator)
 
-Non-negotiable rules per the [validator skill](https://github.com/VisiCore/vct-cribl-pack-validator).
+Non-negotiable rules per the private pack validator skill (an unpublished repository).
 The CI `validate` job and the shared `validate-pack-structure.sh` in
 `jpe-cribl/.github`'s `scripts/` directory enforce the machine-checkable
 subset; the shared workflow checks it out to `.gh-shared/` in CI. The rest are
