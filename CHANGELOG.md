@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.0.2](https://github.com/jpe-cribl/cc-stream-cribl-edge-host-metrics/compare/v1.0.1...v1.0.2) (2026-12-07)
+
+
+### Bug Fixes
+
+* describe an unpublished third-party integration by role ([#62](https://github.com/jpe-cribl/cc-stream-cribl-edge-host-metrics/issues/62)) ([0b5fbc2](https://github.com/jpe-cribl/cc-stream-cribl-edge-host-metrics/commit/0b5fbc212b13235c600e8971b8badd45e88da6c9))
+
 ## [1.0.1](https://github.com/jpe-cribl/cc-stream-cribl-edge-host-metrics/compare/v1.0.0...v1.0.1) (2026-11-10)
 
 
