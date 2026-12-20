@@ -5,8 +5,12 @@ convention — no TypeScript edits needed to add tests.
 
 ## What gets tested
 
-- `routes.test.ts` (structure): route.yml exists, every route has a pipeline, every referenced pipeline file exists, routes use `output: __group`, filters
-  aren't statically falsy, no pipeline named `main`
+- `routes.test.ts` (structure): route.yml exists. Every route has a pipeline,
+  and every pack pipeline has a config file. The default route uses Cribl's
+  built-in pipeline and has no pack-local config file. The suite checks the
+  [default catch-all route rule](validator-rules.md), plus non-default routes
+  use `output: __group`, no filter is statically falsy, and no pipeline is
+  named `main`.
 - `routes.test.ts` (dynamic flow): Per route: a synthetic event matching its filter triggers the named pipeline and isn't dropped (uses live Cribl)
 - `pipelines.test.ts`: Per fixture: pipeline produces non-empty output; partial-match against `<case>.expected.json` if present; required-fields assertion
   (`sourcetype`+`index` for Edge; `host`+`source`+`_time` for Stream) unless `.skip-required-fields` marker present

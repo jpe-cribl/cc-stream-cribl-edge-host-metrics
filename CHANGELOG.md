@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.0.3](https://github.com/jpe-cribl/cc-stream-cribl-edge-host-metrics/compare/v1.0.2...v1.0.3) (2026-12-20)
+
+
+### Bug Fixes
+
+* **routes:** add terminal default catch-all route ([#66](https://github.com/jpe-cribl/cc-stream-cribl-edge-host-metrics/issues/66)) ([179a3a0](https://github.com/jpe-cribl/cc-stream-cribl-edge-host-metrics/commit/179a3a0b0a89dab069c35449b2097ab924ba209f))
+
 ## [1.0.2](https://github.com/jpe-cribl/cc-stream-cribl-edge-host-metrics/compare/v1.0.1...v1.0.2) (2026-12-07)
 
 
